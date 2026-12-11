@@ -1,0 +1,18 @@
+# state + secrets
+data/
+logs/
+*.key
+server.key
+accounts/
+index.json
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# editor
+.vscode/
+.idea/
+.DS_Store
